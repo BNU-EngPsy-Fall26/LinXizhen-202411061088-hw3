@@ -1,0 +1,209 @@
+{
+  "scale_source": "Brooke (1996), SUS",
+  "sus_formula": "2.5 * (sum(odd_item_responses - 1) + sum(5 - even_item_responses))",
+  "trust_instrument": "本项目自编单题，1–7分，不属于SUS",
+  "observations": "5位舍友共用主持人的电脑，主持人确认均按任务说明独立完成3项任务。具体采用线上还是本地版本未明确记录；未记录任务时间、逐步求助、既往使用经验。",
+  "summary": {
+    "n": 5,
+    "task_count": 15,
+    "independent_completions_reported_by_host": 15,
+    "sus_mean": 87.5,
+    "sus_min": 72.5,
+    "sus_max": 95.0,
+    "trust_mean": 4.2,
+    "trust_min": 3,
+    "trust_max": 5
+  },
+  "participants": [
+    {
+      "participant": "P01",
+      "source_file": "raw/P01_questionnaire.txt",
+      "sus_items_1_to_10": [
+        5,
+        2,
+        5,
+        1,
+        4,
+        1,
+        5,
+        1,
+        4,
+        1
+      ],
+      "sus_adjusted_items": [
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "sus_score": 92.5,
+      "trust_1_to_7": 4,
+      "comment": "暂未发现明显问题",
+      "task_outcomes": [
+        "独立完成",
+        "独立完成",
+        "独立完成"
+      ],
+      "task_outcome_source": "主持人在本次对话中的总体确认；未提供独立逐项观察表",
+      "task_times_seconds": null
+    },
+    {
+      "participant": "P02",
+      "source_file": "raw/P02_questionnaire.txt",
+      "sus_items_1_to_10": [
+        3,
+        1,
+        5,
+        1,
+        4,
+        1,
+        5,
+        1,
+        4,
+        1
+      ],
+      "sus_adjusted_items": [
+        2,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "sus_score": 90.0,
+      "trust_1_to_7": 3,
+      "comment": "感觉不是很深入？比较像复述课程。",
+      "task_outcomes": [
+        "独立完成",
+        "独立完成",
+        "独立完成"
+      ],
+      "task_outcome_source": "主持人在本次对话中的总体确认；未提供独立逐项观察表",
+      "task_times_seconds": null
+    },
+    {
+      "participant": "P03",
+      "source_file": "raw/P03_questionnaire.txt",
+      "sus_items_1_to_10": [
+        4,
+        2,
+        5,
+        1,
+        5,
+        1,
+        5,
+        1,
+        5,
+        1
+      ],
+      "sus_adjusted_items": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "sus_score": 95.0,
+      "trust_1_to_7": 5,
+      "comment": "挺好的，我问的问题都回答得不错。",
+      "task_outcomes": [
+        "独立完成",
+        "独立完成",
+        "独立完成"
+      ],
+      "task_outcome_source": "主持人在本次对话中的总体确认；未提供独立逐项观察表",
+      "task_times_seconds": null
+    },
+    {
+      "participant": "P04",
+      "source_file": "raw/P04_questionnaire.txt",
+      "sus_items_1_to_10": [
+        2,
+        3,
+        3,
+        1,
+        3,
+        1,
+        5,
+        2,
+        4,
+        1
+      ],
+      "sus_adjusted_items": [
+        1,
+        2,
+        2,
+        4,
+        2,
+        4,
+        4,
+        3,
+        3,
+        4
+      ],
+      "sus_score": 72.5,
+      "trust_1_to_7": 4,
+      "comment": "用词不简单，很多时候需要追问，有点麻烦。",
+      "task_outcomes": [
+        "独立完成",
+        "独立完成",
+        "独立完成"
+      ],
+      "task_outcome_source": "主持人在本次对话中的总体确认；未提供独立逐项观察表",
+      "task_times_seconds": null
+    },
+    {
+      "participant": "P05",
+      "source_file": "raw/P05_questionnaire.txt",
+      "sus_items_1_to_10": [
+        3,
+        2,
+        5,
+        1,
+        4,
+        1,
+        5,
+        1,
+        4,
+        1
+      ],
+      "sus_adjusted_items": [
+        2,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "sus_score": 87.5,
+      "trust_1_to_7": 5,
+      "comment": "感觉和一般ai没区别。",
+      "task_outcomes": [
+        "独立完成",
+        "独立完成",
+        "独立完成"
+      ],
+      "task_outcome_source": "主持人在本次对话中的总体确认；未提供独立逐项观察表",
+      "task_times_seconds": null
+    }
+  ]
+}
